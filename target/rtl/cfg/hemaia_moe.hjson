@@ -86,12 +86,12 @@
       quad_axi_lite_base_offset: 65536,
       dep_tag_width: 4,
     },
-    // Four dual-256-MAC SwiGLU clusters, each with 8 MiB / 64-bank TCDM.
+    // Four FP16xINT4 dual-256-MAC SwiGLU clusters, each with 8 MiB / 64-bank TCDM.
     clusters: [
-      "snax_dual_versacore_int16x4_multidim_spatial_k8_8x4_4lane_bgran2_highgran_search_2",
-      "snax_dual_versacore_int16x4_multidim_spatial_k8_8x4_4lane_bgran2_highgran_search_2",
-      "snax_dual_versacore_int16x4_multidim_spatial_k8_8x4_4lane_bgran2_highgran_search_2",
-      "snax_dual_versacore_int16x4_multidim_spatial_k8_8x4_4lane_bgran2_highgran_search_2",
+      "snax_dual_versacore_fp16x4_multidim_spatial_k8_8x4_4lane",
+      "snax_dual_versacore_fp16x4_multidim_spatial_k8_8x4_4lane",
+      "snax_dual_versacore_fp16x4_multidim_spatial_k8_8x4_4lane",
+      "snax_dual_versacore_fp16x4_multidim_spatial_k8_8x4_4lane",
     ],
     hemaia_xdma_cfg: {
       bender_target: ["hemaia_xdma"],
